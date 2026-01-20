@@ -1,6 +1,6 @@
 **Zackery's tech journal**
 
-Class 1-1
+Lab 1-1
 (doc for picture link: https://docs.google.com/document/d/1CkvjqPeWvW-4dsI1NlnXSqvLyjlMCK5j6iSj0xeS3j0/edit?usp=sharing)
 PC configs : 
 i. IPv4 Address: 192.169.1.35
@@ -28,3 +28,15 @@ Champlain has 3 IP addresses
 
 Partner ping:
 different from google with faster ping
+
+Lab 2-1
+In today's lab we used CISCO packet tracer and had 2 switches, with those switches we connected them using a copper cross-over wire. Both of these switches were attached to 3 (on each side) PCs, then proceeding to ping different pcs using the command prompt.
+
+Using Packet Tracer:
+packet tracer has options on the bottom left of the application that can allow you to easily and freely choose if you want a workstation, pc, switches and more, all you need to do is drag and drop an item like a workstation, then connect them using one of the wire icons in the menu.
+
+Connecting cables:
+after connecting the copper cables, you can select which port you want to connect them through. once selected, you simply click on another object, I clicked on our switch, which allowed me to choose which of the many ports I could connect the PC to.
+
+Cmd Prompt: 
+to access Cmd line prompt within a PC, all that was needed was to click on one of the PCs and then navigate to the desktop tab, then select command prompt
