@@ -40,3 +40,25 @@ after connecting the copper cables, you can select which port you want to connec
 
 Cmd Prompt: 
 to access Cmd line prompt within a PC, all that was needed was to click on one of the PCs and then navigate to the desktop tab, then select command prompt
+
+lab 2-2
+
+
+Default Gateway: 10.0.2.2
+
+Summary: in this lab, we were to ping out default gateway and a separate website to find destination and source MAC addresses, describing what we see, the differences in between different pings
+IP route to find the default gateway proved useful to find default gateway
+A problem was the error I encountered in the lab computers making me reinstall kali and virtualbox on my laptop
+A MAC address is a unique identifier for your device in the form of 6, 2 digit hexidecimal values
+To find a MAC address you would ping a website or default gateway
+Wireshark is used to capture and inspect network traffic
+To find a protocol in wireshark, you would need to click on one of the pings, and it tells you the protocol on the right, but also on the first drop down, you can find the protocol in the frame
+
+Question: What is the MAC address of your workstation's NIC? What is the MAC address of the Default Gateway Router interface (NIC)?
+MAC address: 08:00:27:63:B0:05
+gateway MAC address: 52:55:0a:00:02:02 
+
+Answer: Compare the source/destination MAC address with the MAC addresses captured above.  Are they the same or different? Discuss why they are the same or different.
+The screenshot where I pinged the default gateway, it was a request ping, meaning its sent out from me, same as the most recent screenshot where it was also a request, pinging [www.timeslive.co.za](http://www.timeslive.co.za/).
+The difference is that the destination IP address is the same as the ping address from screenshot 1, however, the latest screenshot destination is different from the source address. However both MAC addresses are the same.
+
