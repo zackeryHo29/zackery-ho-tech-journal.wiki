@@ -79,3 +79,19 @@ Individual labs will also contain specific items to include or questions to answ
 	
 Make sure to document among other things, how to dump your ARP cache in Linux (see videos from module 2) in Linux.  Make sure to reflect on this exercise as well.
 sudo ip -s -s neigh flush all to dump cache in linux 
+
+LAB 3-2
+
+A brief (one sentence) summary describing what you did in the lab.
+Finding out why or how google isn’t showing a MAC address.
+Any commands or instructions that you found useful and will need to use again in the future.
+	Ping 8.8.8.8 or any ping command.
+Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+	A loss of partner, and using a personal system to run VMs
+Labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)
+Deliverable 6: Add link to typed up tech journal notes. 
+Make sure you understand ARP
+Arp is a protocol to communicate between IPv4 Networks
+Make sure you know how to capture a packet and how to look through network traffic. 
+Going through wireshark and finding an ARP packet or an ICMP packet and seeing its network details
+
