@@ -95,3 +95,9 @@ Arp is a protocol to communicate between IPv4 Networks
 Make sure you know how to capture a packet and how to look through network traffic. 
 Going through wireshark and finding an ARP packet or an ICMP packet and seeing its network details
 
+LAB 4-2
+
+Summary: this lab, we connected both ireland, joyce and skiff routers with 2 PCs, one using the second available IP and one using the Last available. Each were connected with the proper wiring and we just sent PDUs to different PCs from different routers.
+Problem occurred was just how the pings werent going through remote networks, and problem was solved by debugging layer by layer to identify the problem.
+We used the second IPs instead of the first since we used them for the default gateway for the PCs and .0 for the network. PDUs just transport information from layer to layer, and in packet tracer, you just click the envelope button and select destination and sending location, and I really only used the ping command to test if the pings were actually going through.
+screenshots were in the doc.
