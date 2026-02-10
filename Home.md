@@ -101,3 +101,10 @@ Summary: this lab, we connected both ireland, joyce and skiff routers with 2 PCs
 Problem occurred was just how the pings werent going through remote networks, and problem was solved by debugging layer by layer to identify the problem.
 We used the second IPs instead of the first since we used them for the default gateway for the PCs and .0 for the network. PDUs just transport information from layer to layer, and in packet tracer, you just click the envelope button and select destination and sending location, and I really only used the ping command to test if the pings were actually going through.
 screenshots were in the doc.
+
+LAB 5-1
+
+summary: this lab we used CISCO packet tracer again to see and show how to connect different networks, and ping PCs from those different networks through the router. Through router 0, we added ethernet modules to connect seperate switches that connected to their respective PCs and through that config tab on the router, the IP addresses for FastEth 0/0, 1/0, and 2/0, were set as the default gateways for switch 0-1-2.
+Problems:none occurred
+Commands used: show IP route, and netstat -r to show the IP route table
+to connect to a router, give the router modules that then connects to a switch that then connects to PCs. Make sure the IP configuration for fast ethernet is the default gateway for each PC you want to connect. other than that, just make sure you have an IP for each device, including router0, and each PC, make sure the default gateway for each PC is the same as the IP address of the router, then just make sure you have a subnet mask for the ips (when using a /24 its 255.255.255.0).
