@@ -108,3 +108,10 @@ summary: this lab we used CISCO packet tracer again to see and show how to conne
 Problems:none occurred
 Commands used: show IP route, and netstat -r to show the IP route table
 to connect to a router, give the router modules that then connects to a switch that then connects to PCs. Make sure the IP configuration for fast ethernet is the default gateway for each PC you want to connect. other than that, just make sure you have an IP for each device, including router0, and each PC, make sure the default gateway for each PC is the same as the IP address of the router, then just make sure you have a subnet mask for the ips (when using a /24 its 255.255.255.0).
+
+Lab 6-1
+
+Summary/reflection: in this lab, we used class data and discovered how to add and find different network/subnet using the increment, which increment = 256 - (subnet value in last intresting octet), to find the total amount of usable hosts, we need to 2^(32-CIDR value) = total amount of avalible hosts. so for example, if the CIDR value is 21, we do 2^(32-21) or 2^11. That means, we have 2048 available hosts. So, for example, if our network is 172.16.8.0 and we use the CIDR of /21, /21 is using the 3rd octet, while the last subnet value is 248. So, the increment is 256-248 = 8. That means the next network will be 172.16.16.0 and with this, we know the broadcast address for 172.16.8.0 network will be 172.16.16.0 - 1 ip address, which is 172.16.15.255, with the last available IP is the broadcast - 1. 
+
+
+Using all the data gathered, we just configured PCs to the switches that then connected to each router, and using the correct data we collected, we could send PDUs to whichever PC we wanted.
