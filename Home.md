@@ -115,3 +115,8 @@ Summary/reflection: in this lab, we used class data and discovered how to add an
 
 
 Using all the data gathered, we just configured PCs to the switches that then connected to each router, and using the correct data we collected, we could send PDUs to whichever PC we wanted.
+
+lab 7-1
+
+Summary: in this lab, we used wireshark to the record the tracert to a specific IP. We then used this data and analyzed the time to live packets, figured out how and why they work. More about Tracert: Tracert or Traceroute finds a path between two routers by sending packets with increasing TTL values (time to live). When the packet reaches the destination, it then returns with an unreachable/time exceeded request. This basically tells you at what point a connection is broken, or shows the latency between two points.
+
