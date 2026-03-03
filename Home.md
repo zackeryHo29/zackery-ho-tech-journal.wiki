@@ -120,3 +120,8 @@ lab 7-1
 
 Summary: in this lab, we used wireshark to the record the tracert to a specific IP. We then used this data and analyzed the time to live packets, figured out how and why they work. More about Tracert: Tracert or Traceroute finds a path between two routers by sending packets with increasing TTL values (time to live). When the packet reaches the destination, it then returns with an unreachable/time exceeded request. This basically tells you at what point a connection is broken, or shows the latency between two points.
 
+Lab 8-1
+
+summary: in this lab, we configured static IPs in packet tracer. to do this, we simply added ips from each lan, since the routers doesn't know that certain PCs from other lans doesn't exist, we make it known by exposing that IP to the router, which was connected by the router inbetween.
+
+Static route how-to: to make a static route, go to the routers CLI settings and type enable, then type config to go to config mode. After, add the default gateway of the LAN your router is directly connected to, then the subnet mask, then add the IPs of the PCs that you want to connect.
