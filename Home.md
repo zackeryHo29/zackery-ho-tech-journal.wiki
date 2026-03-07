@@ -125,3 +125,11 @@ Lab 8-1
 summary: in this lab, we configured static IPs in packet tracer. to do this, we simply added ips from each lan, since the routers doesn't know that certain PCs from other lans doesn't exist, we make it known by exposing that IP to the router, which was connected by the router inbetween.
 
 Static route how-to: to make a static route, go to the routers CLI settings and type enable, then type config to go to config mode. After, add the default gateway of the LAN your router is directly connected to, then the subnet mask, then add the IPs of the PCs that you want to connect.
+
+Lab 8-2
+
+Summary: In this lab, we toyed around with more static IPs, basically the same as 8-1, though now, giving a realworld scenario and just establishing the connection between labs and routers
+
+One little hiccup or troubleshooting step that I took was that I accedentally configured the static IP with the use of the ip of the router instead of the network ID.
+
+Static Routing: simply, static routing is the use of having a PC detect another PC on a different LAN through the routers. Giving the information about the PC to the opposite router using first the network ID, the subnet, then the LAN gateway
