@@ -133,3 +133,12 @@ Summary: In this lab, we toyed around with more static IPs, basically the same a
 One little hiccup or troubleshooting step that I took was that I accedentally configured the static IP with the use of the ip of the router instead of the network ID.
 
 Static Routing: simply, static routing is the use of having a PC detect another PC on a different LAN through the routers. Giving the information about the PC to the opposite router using first the network ID, the subnet, then the LAN gateway
+
+LAB 9-1
+
+Summary: in this lab, we did the same thing as lab 8, but this time, instead of configuring each static IP for each router, we used RIP routes. Using this, the whole thing was much more efficient and less time consuming.
+
+How to configure ripv2: 
+go to router
+Cli
+>enable>config terminal> router rip> version 2> ip add of router> hop for other routers> repeat
