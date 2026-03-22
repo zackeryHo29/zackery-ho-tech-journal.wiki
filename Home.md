@@ -142,3 +142,10 @@ How to configure ripv2:
 go to router
 Cli
 >enable>config terminal> router rip> version 2> ip add of router> hop for other routers> repeat
+
+
+LAB 9-2
+
+summary: in this lab, we essentially did the same thing, but instead of using rip routes, we are using ospfV2. Configuring and being able to ping each pc using these routes. 
+
+how to configure ospfV2: enable>config terminal> router ospf 1> lan of router> connection to other router(s)
