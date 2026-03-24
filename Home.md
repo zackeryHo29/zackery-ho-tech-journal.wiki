@@ -169,3 +169,32 @@ How do you enter simulation mode in Packet Tracer?
 How do you set which types of packets you want to see in Simulation Mode?
 
 	To select the types of packets you want to view, use the filter button and only check the one you’d like to view
+
+no troubleshooting steps (nothing to troubleshoot/no problem)
+
+Lab 10-2
+
+Summary: in this lab, we set up a basic LAN and simply observed the MAC address table
+
+pre lab:
+What is the MAC address of the ethernet adapter on PC0?
+000c 85A4 812B
+Is there an IP address?
+Not yet set
+Hold the mouse over the switch to see the configuration.
+Are there IP addresses assigned?
+no
+post:
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f3e6d37e-7fff-fbac-739b-c659dce18feb"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:13pt;font-family:Arial,sans-serif;color:#273540;background-color:#fbeeb8;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">What does it mean for PCs to be &quot;on the same network&quot;?</span></p><ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:disc;font-size:13pt;font-family:Arial,sans-serif;color:#273540;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;" role="presentation"><span style="font-size:13pt;font-family:Arial,sans-serif;color:#273540;background-color:#fbeeb8;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">To have the same network address</span></p></li><li dir="ltr" style="list-style-type:disc;font-size:13pt;font-family:Arial,sans-serif;color:#273540;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"><br /></li></ul><div dir="ltr" style="margin-left:0pt;" align="left">
+MAC Address | Port
+-- | --
+0001.6461.e15b | Fa0/11
+0006.2a30.3b1b | Fa0/12
+000c.85a4.812b | Fa0/10
+00e0.f72c.0979 | Fa0/13
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
