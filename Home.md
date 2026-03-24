@@ -184,3 +184,16 @@ Not yet set
 Hold the mouse over the switch to see the configuration.
 Are there IP addresses assigned?
 no
+
+nothing to troubleshoot...
+LAB 10-3
+
+summary: in this lab, we just set up the same thing except, here, we set up the network to view http packets, and saving configurations if the router turns off.
+
+To use simulation mode: simply press the simulation button, to view what packet you want to view, click on the packet you want to see using the filter menu. After, just click on the packet to view the details.
+
+To save configuration on routers, just press the save button next to NVRAM
+
+USEFUL TIPS: to filter quicker, use show all/none then just click the one you want to view
+
+nothing to troubleshoot...
