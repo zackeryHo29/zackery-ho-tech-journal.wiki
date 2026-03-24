@@ -149,3 +149,23 @@ LAB 9-2
 summary: in this lab, we essentially did the same thing, but instead of using rip routes, we are using ospfV2. Configuring and being able to ping each pc using these routes. 
 
 how to configure ospfV2: enable>config terminal> router ospf 1> lan of router> connection to other router(s)
+
+Lab 10-1
+
+summary: in this lab, we simply configured a basic router with 3 different pcs connected, and observed the routing, that being what happens when you send a packet and how the destination/source IP of the packet changes as it reaches the router.
+
+Why does the Destination MAC of the packet arriving at the switch match the Source MAC of the packet leaving the switch? (3 point)
+
+This is because when it arrives at the switch, it swaps it since its forwarding the packet to the switch makes the new destination IP the source IP since now it’s getting sent to the real destination, the next PC
+
+How do you set the IP and subnet mask on different interfaces of a multilayer switch?
+
+To set the IP and subnet mask on a multilayer switch, you need to see what port the pc is connected to (ie fasteth 1/0) and through that, simply make the ip of the port equal to the first ip after the network id you used for the pc
+
+How do you enter simulation mode in Packet Tracer?
+
+	To enter simulation mode in packet tracer, press the simulation button on the bottom right of the screen
+
+How do you set which types of packets you want to see in Simulation Mode?
+
+	To select the types of packets you want to view, use the filter button and only check the one you’d like to view
