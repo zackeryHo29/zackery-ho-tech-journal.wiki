@@ -197,3 +197,18 @@ To save configuration on routers, just press the save button next to NVRAM
 USEFUL TIPS: to filter quicker, use show all/none then just click the one you want to view
 
 nothing to troubleshoot...
+
+LAB 11-1
+
+summary: we used the packet tracer file as a build off to create VLANs or virtual LANs in order to ping pcs from the same VLAN.
+
+- Why can't PC's on different VLANs ping one another? 
+VLANS operate through layer 2, without a layer three device to send out information or make any routes, you can't ping through VLANs
+
+to create a VLAN on a switch, you need to add each end device through the VLAN database and create trunk routes to ping through the VLAN
+
+to config an access port, after adding to the VLAN database, just choose the specific end device for the port it's connected to
+
+to config a Trunk port, you have to select all end devices within the VLAN database, connected though the gigabit eth ports
+
+nothing to troubleshoot....
