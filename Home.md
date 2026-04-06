@@ -212,3 +212,9 @@ to config an access port, after adding to the VLAN database, just choose the spe
 to config a Trunk port, you have to select all end devices within the VLAN database, connected though the gigabit eth ports
 
 nothing to troubleshoot....
+
+LAB 11-2
+
+summary:in this lab we configured a wireless LAN using wireless connections configured using SSID wireless access. 
+
+troubleshoot: overall, I needed to guess and shoot because for my packet tracer, most if not all of the GUI was not labeled, so i needed to spend alot of time trying to guess what was what (it worked after 30 minutes)
