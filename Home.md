@@ -218,3 +218,129 @@ LAB 11-2
 summary:in this lab we configured a wireless LAN using wireless connections configured using SSID wireless access. 
 
 troubleshoot: overall, I needed to guess and shoot because for my packet tracer, most if not all of the GUI was not labeled, so i needed to spend alot of time trying to guess what was what (it worked after 30 minutes)
+
+final notes:
+OSI Model (Layers 1–4)
+Layer 1 – Physical
+Transmits raw bits over media (cables, signals)
+Devices: hubs, cables
+Layer 2 – Data Link
+Frames, MAC addressing, error detection
+Devices: switches
+Layer 3 – Network
+Logical addressing (IP), routing
+Devices: routers
+Layer 4 – Transport
+End-to-end delivery, ports, TCP/UDP
+Devices (Layer, Function, Config)
+Hub (Layer 1)
+Broadcasts data to all ports
+No configuration, no intelligence
+Switch (Layer 2)
+Uses MAC table to forward frames
+Config: VLANs, port settings
+Multilayer Switch (Layer 3)
+Switching + routing
+Config: VLANs, inter-VLAN routing, IP interfaces
+Router (Layer 3)
+Routes packets between networks
+Config: IP addresses, routing protocols, interfaces
+Addresses & Configuration
+MAC Address
+Format: 6 pairs of hex (e.g., 00:1A:2B:3C:4D:5E)
+First 3 bytes = OUI (vendor/manufacturer)
+Last 3 bytes = UID (device-specific)
+IPv4 Address
+Format: 4 octets (e.g., 192.168.1.1)
+Network ID vs Host ID
+Determined by subnet mask
+Network = identifies network
+Host = identifies device
+IP Addressing Concepts
+Private IP Ranges
+10.0.0.0 – 10.255.255.255
+172.16.0.0 – 172.31.255.255
+192.168.0.0 – 192.168.255.255
+Subnet Mask / VLSM
+Divides networks into smaller subnets
+Allocates IPs efficiently based on need
+Switches & Routers Concepts
+Network Topologies
+Star, bus, ring, mesh
+MAC Address Table
+Maps MAC → switch port
+Routing Table
+Stores paths to networks
+Default Gateway
+Router IP used to reach outside networks
+Static vs Dynamic Routing
+Static: manually configured
+Dynamic: uses protocols (OSPF, RIP)
+Wireless Routing
+Combines routing + access point functions
+VLANs
+Segment network logically
+Improve security and performance
+Wireless Networking Terms
+SSID – network name
+Access Point (AP) – provides wireless access
+Channel – frequency band used
+WPA2 – wireless security protocol
+DHCP – automatically assigns IP addresses
+Commands
+ipconfig
+Shows IP info
+ipconfig /all
+Detailed config (MAC, DHCP, DNS)
+ping
+Tests connectivity (uses ICMP)
+tracert
+Shows path to destination
+nslookup
+Queries DNS for domain/IP
+Protocols
+ICMP – error reporting (ping)
+ARP – maps IP → MAC
+DHCP – assigns IPs
+HTTP – web traffic
+RIPv2 – distance-vector routing
+OSPF – link-state routing
+IGP vs EGP
+IGP: within network (OSPF, RIP)
+EGP: between networks (BGP)
+Security
+CIA Triad
+Confidentiality, Integrity, Availability
+Firewall
+Filters traffic
+IDS vs IPS
+IDS: detects threats
+IPS: detects + blocks
+Packet Tracer Skills
+Connect:
+PCs ↔ switches
+Switches ↔ routers
+Routers ↔ routers
+Configure Router Interfaces:
+Enable port (no shutdown)
+Assign IP + subnet mask
+Configure PCs:
+IP address
+Subnet mask
+Default gateway
+PDU vs Ping
+PDU: simulation tool
+Ping: real connectivity test
+VLAN Configuration:
+Access port = single VLAN
+Trunk port = multiple VLANs
+Wireless Setup:
+Configure router
+Connect laptop via SSID
+Troubleshooting Methodology
+Identify problem
+Establish theory
+Test theory
+Implement fix
+Verify solution
+Document results
